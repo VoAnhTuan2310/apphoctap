@@ -1,0 +1,6 @@
+{
+  "appId": "com.eduquiz.app",
+  "appName": "EduQuiz",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}

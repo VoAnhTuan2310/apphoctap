@@ -1,0 +1,8 @@
+node_modules/
+db/database.db
+.env
+frontend/dist/
+frontend/android/
+.gradle/
+.idea/
+*.log
